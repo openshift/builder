@@ -2,8 +2,6 @@ module github.com/openshift/builder
 
 go 1.25.0
 
-toolchain go1.25.0
-
 require (
 	github.com/MakeNowJust/heredoc v1.0.0
 	github.com/containers/buildah v1.39.7
