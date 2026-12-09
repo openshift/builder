@@ -382,6 +382,8 @@ github.com/opencontainers/runtime-tools v0.9.1-0.20230914150019-408c51e934dc h1:
 github.com/opencontainers/runtime-tools v0.9.1-0.20230914150019-408c51e934dc/go.mod h1:8tx1helyqhUC65McMm3x7HmOex8lO2/v9zPuxmKHurs=
 github.com/opencontainers/selinux v1.11.0 h1:+5Zbo97w3Lbmb3PeqQtpmTkMwsW5nRI3YaLpt7tQ7oU=
 github.com/opencontainers/selinux v1.11.0/go.mod h1:E5dMC3VPuVvVHDYmi78qvhJp8+M586T4DlDRYpFkyec=
+github.com/openshift-sustaining/compress v1.17.9-sec.1 h1:O/d0UnXP4fJfrI0aEz1z+gkVQChBV5Igb9fxMyCEGp8=
+github.com/openshift-sustaining/compress v1.17.9-sec.1/go.mod h1:Di0epgTjJY877eYKx5yC51cX2A2Vl2ibi7bDH9ttBbw=
 github.com/openshift-sustaining/crypto v0.24.0-sec.4 h1:aN61phihH2hr0j/gQUYEV4Ri86kx3Lg6BYumsIgx56Y=
 github.com/openshift-sustaining/crypto v0.24.0-sec.4/go.mod h1:Z1PMYSOR5nyMcyAVAIQSKCDwalqy85Aqn1x3Ws4L5DM=
 github.com/openshift-sustaining/net v0.35.0-sec.4 h1:Iby7f5aipaxoDnCzIaMGfVDjy4Qopq2L12fDzjcSx1U=
