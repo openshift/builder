@@ -242,3 +242,5 @@ replace (
 replace golang.org/x/crypto => github.com/openshift-sustaining/crypto v0.33.0-sec.5
 
 replace golang.org/x/net => github.com/openshift-sustaining/net v0.35.0-sec.4
+
+replace github.com/klauspost/compress => github.com/openshift-sustaining/compress v1.17.11-sec.1
