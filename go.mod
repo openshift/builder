@@ -200,6 +200,8 @@ replace (
 	// temporary replacement for development purposes
 	github.com/containerd/containerd => github.com/containerd/containerd v1.6.6
 	github.com/docker/docker => github.com/docker/docker v0.0.0-20200911110540-7ca355652fe0
+	// CVE-2026-116591: use sustaining fork backport compatible with Go 1.19
+	github.com/klauspost/compress => github.com/openshift-sustaining/compress v1.17.6-sec.1
 	// Needed to resolve broken transitive dependencies in buildkit and s2i
 	golang.org/x/crypto => github.com/openshift-sustaining/crypto v0.24.0-sec.4.1
 
