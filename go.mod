@@ -260,3 +260,5 @@ replace github.com/docker/docker => github.com/docker/docker v25.0.3+incompatibl
 replace golang.org/x/crypto => github.com/openshift-sustaining/crypto v0.33.0-sec.5
 
 replace golang.org/x/net => github.com/openshift-sustaining/net v0.43.0-sec.4
+
+replace github.com/klauspost/compress => github.com/openshift-sustaining/compress v1.18.4-sec.1
